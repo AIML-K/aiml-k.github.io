@@ -18,7 +18,7 @@ organizations:
     url: 'http://www.korea.edu'
 
 # Short bio (displayed in user profile at end of posts)
-bio: I can't go to Kyunghee University :(
+bio: 
 
 interests:
   - Bayesian Optimization
@@ -57,9 +57,9 @@ social:
   - icon: linkedin
     icon_pack: fab
     link: https://www.linkedin.com/in/%EA%B2%BD%ED%9D%AC-%EB%85%B8-4545212b2/
-  - icon: cv
-    icon_pack: ai
-    link: cv/CV_KyungheeRoh_20260610.pdf
+  # - icon: cv
+  #   icon_pack: ai
+  #   link: cv/CV_KyungheeRoh_20260610.pdf
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ''
@@ -82,4 +82,3 @@ My name is Roh Kyunghee, and I am a master's student in the Department of Mathem
 Through projects with Samsung Display and Hyundai Motor Company, I experienced the complexity of industrial data and the challenges arising from distribution shifts across different environments. These experiences led me to develop a strong interest in Root Cause Analysis for identifying the underlying causes of anomalies in manufacturing processes and Domain Adaptation for building models that remain robust under changing data distributions. 
 
 <!-- 그 외의 것/trivia -->
-Actually... I graduated from the Department of Physics at Konkuk University. But, after studying Quantum Mechanics, I realized that physics was not my path. 
