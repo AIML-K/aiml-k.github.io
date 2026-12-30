@@ -17,10 +17,6 @@ superuser: false
 # Role/position
 role: Undergraduate Student
 
-# Organizations/Affiliations
-organizations:
-  - name: Duksung Women's University
-    url: 'https://www.duksung.ac.kr/'
 
 # Short bio (displayed in user profile at end of posts)
 bio: Exploring how AI remembers and forgets.
@@ -58,7 +54,6 @@ user_groups:
   - Undergraduate Students
 ---
 
-I study Computer Science, Engineering and Converged Technology at Duksung Women’s University and am currently an undergraduate researcher at AIML@K, Korea University.
 
 Many students find their way into AI research through mathematics. For me, it was the other way around. Studying AI made me appreciate the importance of mathematics. Since then, I have come to admire the ease with which some researchers use mathematics to explore and express their ideas.
 

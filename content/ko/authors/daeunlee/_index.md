@@ -16,10 +16,6 @@ superuser: false
 # Role/position
 role: 학부연구생
 
-# Organizations/Affiliations
-organizations:
-  - name: 덕성여자대학교
-    url: 'https://www.duksung.ac.kr/'
 
 # Short bio (displayed in user profile at end of posts)
 bio: 인공지능이 어떻게 기억하고 잊는지 탐구합니다.
@@ -57,7 +53,6 @@ user_groups:
   - 학부학생
 ---
 
-덕성여자대학교 디지털소프트웨어공학부에 재학 중이며, 현재 고려대학교 AIML@K에서 학부연구생으로 활동하고 있습니다.
 
 많은 학생들이 수학을 공부하다가 인공지능 연구에 입문하곤 하지만, 저는 그 반대입니다. 인공지능을 공부하면서 비로소 수학의 중요성을 깨달았고, 수학이라는 무기로 자신의 아이디어를 자유롭게 탐구하고 표현하는 연구자들을 동경하게 되었던 것 같습니다.
 
